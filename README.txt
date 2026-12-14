@@ -1,0 +1,2 @@
+KKJ MCH Calculator v7.5 — research prototype, not for clinical decisions.
+Extract ZIP and upload all files to the root of a NEW GitHub Pages repository. Enable Pages from main / root. Open online once before testing airplane mode. Existing bilirubin logic retained. WHO coefficients: https://github.com/jcarvalho45/whoFetalGrowth/blob/main/coefficientsGlobalV3.csv . Estimated percentiles use seven quantiles and log interpolation; independent validation against official WHO calculator pending. No clinical use.
